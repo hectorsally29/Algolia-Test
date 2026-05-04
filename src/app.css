@@ -1,0 +1,175 @@
+* {
+  box-sizing: border-box;
+}
+
+/* Instant Search */
+.ais-Hits-list {
+  display: flex;
+  width: 100%;
+}
+
+.ais-Hits-item {
+  display: flex;
+  width: 100%;
+  box-shadow: none;
+  border: 0;
+}
+
+/* Header */
+.header {
+  position: fixed;
+  display: flex;
+  width: 100%;
+  background: #252321;
+  padding: 1rem 2rem;
+  margin-bottom: 1rem;
+  justify-content: center;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-grow: 1;
+  width: 100%;
+  min-height: 50px;
+  max-width: 1200px;
+}
+
+.header__logo-container {
+  min-width: 150px;
+}
+
+.header__logo svg {
+  fill: white;
+}
+
+.header__searchbox-container {
+  height: 32px;
+  flex-grow: 1;
+  margin-left: 5%;
+}
+
+.header__searchbox input {
+  border-radius: 2px;
+  background-color: #fff;
+  padding: 8px 26px;
+}
+
+.header__searchbox input:focus {
+  outline: none;
+  border: 1px solid #252321;
+  border-bottom: 0;
+  border-radius: 2px 2px 0 0;
+}
+
+/*Results*/
+.results {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 120px 1rem 0;
+}
+
+.results__container {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+}
+
+/* Facets */
+.facet-panel {
+  flex: 1;
+}
+
+/* Hits */
+.search-panel {
+  flex: 3;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.search-panel__results li {
+  justify-content: space-between;
+}
+
+.search-panel__results li {
+  width: 30%;
+}
+
+.ais-Highlight-highlighted {
+  color: inherit;
+  font-size: inherit;
+}
+
+.result-hit {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.result-hit__main {
+  flex: 1;
+}
+
+.result-hit__price {
+  margin: 0.25rem 0 0;
+}
+
+.result-hit__pricing {
+  margin: 0.35rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.result-hit__price-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 0.5rem;
+}
+
+.result-hit__price-label {
+  flex: 0 0 2.25rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #6b6b6b;
+}
+
+.result-hit__price-was {
+  text-decoration: line-through;
+  color: #6b6b6b;
+  font-size: 0.95rem;
+}
+
+.result-hit__price-row--now {
+  align-items: center;
+}
+
+.result-hit__price-now {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #1a7f37;
+}
+
+.result-hit__price-badge {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: #fff;
+  background: #252321;
+  padding: 0.15rem 0.4rem;
+  border-radius: 2px;
+}
+
+#searchbox {
+  margin-bottom: 2rem;
+}
+
+#pagination {
+  margin: 2rem auto;
+  text-align: center;
+}
