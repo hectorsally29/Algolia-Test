@@ -1,27 +1,27 @@
-# See https://help.github.com/ignore-files/ for more about ignoring files.
+# # See https://help.github.com/ignore-files/ for more about ignoring files.
 
-# dependencies
-/node_modules
+# # dependencies
+# /node_modules
 
-# testing
-/coverage
+# # testing
+# /coverage
 
-# production
-/dist
-/.cache
+# # production
+# /dist
+# /.cache
 
-# misc
-.DS_Store
-.env
-.env.test
+# # misc
+# .DS_Store
+# .env
+# .env.test
 
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+# npm-debug.log*
+# yarn-debug.log*
+# yarn-error.log*
 
-.vscode
+# .vscode
 
-.parcel-cache
+# .parcel-cache
 
-# vite
-vite.config.*.timestamp*
+# # vite
+# vite.config.*.timestamp*
